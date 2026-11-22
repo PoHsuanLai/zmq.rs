@@ -2,395 +2,392 @@
 [1m[92m     Locking[0m 182 packages to highest compatible versions
 [1m[92m      Adding[0m criterion v0.5.1 [1m[33m(available: v0.8.2)[0m
 [1m[92m      Adding[0m parking_lot v0.12.5 [1m[33m(available: v0.13.0)[0m
-[1m[92m      Adding[0m rand v0.9.5 [1m[33m(available: v0.10.3)[0m
+[1m[92m      Adding[0m rand v0.9.5 [1m[33m(available: v0.10.4)[0m
 [1m[92m      Adding[0m thiserror v1.0.69 [1m[33m(available: v2.0.21)[0m
 [1m[92m Downloading[0m crates ...
 [1m[92m  Downloaded[0m async-dispatcher-macros v0.1.1
+[1m[92m  Downloaded[0m async-dispatcher v0.1.2
+[1m[92m  Downloaded[0m cast v0.3.0
 [1m[92m  Downloaded[0m anes v0.1.6
 [1m[92m  Downloaded[0m anstyle v1.0.14
-[1m[92m  Downloaded[0m either v1.19.0
-[1m[92m  Downloaded[0m ppv-lite86 v0.2.21
-[1m[92m  Downloaded[0m async-dispatcher v0.1.2
-[1m[92m  Downloaded[0m crossbeam-epoch v0.9.21
-[1m[92m  Downloaded[0m crossbeam-utils v0.8.23
-[1m[92m  Downloaded[0m dircpy v0.3.21
-[1m[92m  Downloaded[0m aho-corasick v1.1.5
-[1m[92m  Downloaded[0m crossbeam-queue v0.3.14
 [1m[92m  Downloaded[0m env_logger v0.10.2
-[1m[92m  Downloaded[0m system-deps v6.2.2
-[1m[92m  Downloaded[0m futures-task v0.3.34
-[1m[92m  Downloaded[0m target-lexicon v0.12.16
+[1m[92m  Downloaded[0m ciborium-io v0.2.2
+[1m[92m  Downloaded[0m ciborium-ll v0.2.2
+[1m[92m  Downloaded[0m clap_lex v1.1.2
+[1m[92m  Downloaded[0m crossbeam-deque v0.8.8
+[1m[92m  Downloaded[0m crossbeam-epoch v0.9.21
+[1m[92m  Downloaded[0m crossbeam-queue v0.3.14
+[1m[92m  Downloaded[0m either v1.19.0
+[1m[92m  Downloaded[0m indexmap v2.14.2
+[1m[92m  Downloaded[0m async-task v4.7.1
+[1m[92m  Downloaded[0m crossbeam-utils v0.8.23
+[1m[92m  Downloaded[0m clap v4.6.9
+[1m[92m  Downloaded[0m criterion v0.5.1
+[1m[92m  Downloaded[0m criterion-plot v0.5.0
+[1m[92m  Downloaded[0m aho-corasick v1.1.5
+[1m[92m  Downloaded[0m chrono v0.4.45
+[1m[92m  Downloaded[0m clap_builder v4.6.7
+[1m[92m  Downloaded[0m find-msvc-tools v0.1.15
+[1m[92m  Downloaded[0m futures v0.3.34
+[1m[92m  Downloaded[0m dircpy v0.3.21
+[1m[92m  Downloaded[0m errno v0.3.15
 [1m[92m  Downloaded[0m futures-core v0.3.34
+[1m[92m  Downloaded[0m fastrand v1.9.0
+[1m[92m  Downloaded[0m system-deps v6.2.2
+[1m[92m  Downloaded[0m futures-macro v0.3.34
+[1m[92m  Downloaded[0m is-terminal v0.4.17
 [1m[92m  Downloaded[0m memchr v2.8.3
-[1m[92m  Downloaded[0m tokio-macros v2.7.2
-[1m[92m  Downloaded[0m socket2 v0.6.5
-[1m[92m  Downloaded[0m version-compare v0.2.1
-[1m[92m  Downloaded[0m equivalent v1.0.3
-[1m[92m  Downloaded[0m humantime v2.4.0
+[1m[92m  Downloaded[0m num-traits v0.2.19
 [1m[92m  Downloaded[0m toml_datetime v0.6.11
 [1m[92m  Downloaded[0m waker-fn v1.2.0
-[1m[92m  Downloaded[0m zmq-sys2 v0.3.0
-[1m[92m  Downloaded[0m futures v0.3.34
-[1m[92m  Downloaded[0m termcolor v1.4.1
-[1m[92m  Downloaded[0m thiserror v1.0.69
-[1m[92m  Downloaded[0m toml v0.8.23
-[1m[92m  Downloaded[0m walkdir v2.5.0
-[1m[92m  Downloaded[0m zmij v1.0.23
-[1m[92m  Downloaded[0m errno v0.3.15
-[1m[92m  Downloaded[0m fastrand v1.9.0
-[1m[92m  Downloaded[0m futures-channel v0.3.34
-[1m[92m  Downloaded[0m futures-macro v0.3.34
 [1m[92m  Downloaded[0m futures-sink v0.3.34
-[1m[92m  Downloaded[0m getrandom v0.4.3
-[1m[92m  Downloaded[0m itoa v1.0.19
-[1m[92m  Downloaded[0m plotters v0.3.7
-[1m[92m  Downloaded[0m rayon-core v1.13.0
-[1m[92m  Downloaded[0m tinytemplate v1.2.1
-[1m[92m  Downloaded[0m unicode-ident v1.0.27
-[1m[92m  Downloaded[0m uuid v1.29.2
-[1m[92m  Downloaded[0m find-msvc-tools v0.1.15
-[1m[92m  Downloaded[0m futures-executor v0.3.34
-[1m[92m  Downloaded[0m heck v0.5.0
-[1m[92m  Downloaded[0m hex v0.4.3
-[1m[92m  Downloaded[0m iana-time-zone v0.1.65
-[1m[92m  Downloaded[0m quote v1.0.47
-[1m[92m  Downloaded[0m syn v3.0.10
-[1m[92m  Downloaded[0m thiserror-impl v1.0.69
-[1m[92m  Downloaded[0m toml_edit v0.22.27
-[1m[92m  Downloaded[0m zmq2 v0.5.0
-[1m[92m  Downloaded[0m clap_lex v1.1.1
-[1m[92m  Downloaded[0m tokio-util v0.7.20
-[1m[92m  Downloaded[0m winnow v0.7.15
-[1m[92m  Downloaded[0m zerocopy-derive v0.8.63
-[1m[92m  Downloaded[0m syn v2.0.119
-[1m[92m  Downloaded[0m zerocopy v0.8.63
-[1m[92m  Downloaded[0m futures-io v0.3.34
-[1m[92m  Downloaded[0m oorandom v11.1.5
-[1m[92m  Downloaded[0m serde_spanned v0.6.9
-[1m[92m  Downloaded[0m tokio v1.54.1
-[1m[92m  Downloaded[0m slab v0.4.12
-[1m[92m  Downloaded[0m zeromq-src v0.2.6+4.3.4
-[1m[92m  Downloaded[0m cfg-if v1.0.5
-[1m[92m  Downloaded[0m parking v2.2.1
-[1m[92m  Downloaded[0m plotters-svg v0.3.7
-[1m[92m  Downloaded[0m ciborium-io v0.2.2
-[1m[92m  Downloaded[0m pretty_env_logger v0.5.0
-[1m[92m  Downloaded[0m cast v0.3.0
-[1m[92m  Downloaded[0m scopeguard v1.2.0
-[1m[92m  Downloaded[0m is-terminal v0.4.17
-[1m[92m  Downloaded[0m ciborium-ll v0.2.2
-[1m[92m  Downloaded[0m plotters-backend v0.3.7
-[1m[92m  Downloaded[0m asynchronous-codec v0.7.0
-[1m[92m  Downloaded[0m half v2.7.1
-[1m[92m  Downloaded[0m criterion-plot v0.5.0
-[1m[92m  Downloaded[0m proc-macro2 v1.0.107
-[1m[92m  Downloaded[0m pkg-config v0.3.34
-[1m[92m  Downloaded[0m shlex v2.0.1
-[1m[92m  Downloaded[0m signal-hook-registry v1.4.8
-[1m[92m  Downloaded[0m bitflags v1.3.2
-[1m[92m  Downloaded[0m rand_chacha v0.9.0
-[1m[92m  Downloaded[0m same-file v1.0.6
-[1m[92m  Downloaded[0m autocfg v1.5.1
-[1m[92m  Downloaded[0m crossbeam-deque v0.8.8
-[1m[92m  Downloaded[0m lock_api v0.4.14
-[1m[92m  Downloaded[0m pin-project-lite v0.2.17
-[1m[92m  Downloaded[0m rand_core v0.9.5
-[1m[92m  Downloaded[0m jobserver v0.1.35
 [1m[92m  Downloaded[0m once_cell v1.21.4
-[1m[92m  Downloaded[0m log v0.4.35
-[1m[92m  Downloaded[0m parking_lot_core v0.9.12
-[1m[92m  Downloaded[0m async-task v4.7.1
-[1m[92m  Downloaded[0m itertools v0.10.5
-[1m[92m  Downloaded[0m parking_lot v0.12.5
-[1m[92m  Downloaded[0m saa v5.6.4
-[1m[92m  Downloaded[0m serde_derive v1.0.229
-[1m[92m  Downloaded[0m smallvec v1.16.5
-[1m[92m  Downloaded[0m async-trait v0.1.92
-[1m[92m  Downloaded[0m cfg-expr v0.15.8
-[1m[92m  Downloaded[0m ciborium v0.2.2
-[1m[92m  Downloaded[0m futures-lite v1.13.0
+[1m[92m  Downloaded[0m version-compare v0.2.1
+[1m[92m  Downloaded[0m zmq-sys2 v0.3.0
 [1m[92m  Downloaded[0m getrandom v0.3.4
+[1m[92m  Downloaded[0m socket2 v0.6.5
+[1m[92m  Downloaded[0m tokio-macros v2.7.2
+[1m[92m  Downloaded[0m target-lexicon v0.12.16
+[1m[92m  Downloaded[0m thiserror-impl v1.0.69
+[1m[92m  Downloaded[0m tinytemplate v1.2.1
+[1m[92m  Downloaded[0m zmij v1.0.23
+[1m[92m  Downloaded[0m termcolor v1.4.1
+[1m[92m  Downloaded[0m walkdir v2.5.1
+[1m[92m  Downloaded[0m futures-channel v0.3.34
+[1m[92m  Downloaded[0m hex v0.4.3
+[1m[92m  Downloaded[0m toml v0.8.23
+[1m[92m  Downloaded[0m unicode-ident v1.0.27
+[1m[92m  Downloaded[0m zmq2 v0.5.0
+[1m[92m  Downloaded[0m thiserror v1.0.69
+[1m[92m  Downloaded[0m toml_edit v0.22.27
+[1m[92m  Downloaded[0m uuid v1.29.3
+[1m[92m  Downloaded[0m syn v3.0.10
+[1m[92m  Downloaded[0m heck v0.5.0
+[1m[92m  Downloaded[0m parking v2.2.1
+[1m[92m  Downloaded[0m same-file v1.0.6
+[1m[92m  Downloaded[0m tokio-util v0.7.20
+[1m[92m  Downloaded[0m zerocopy-derive v0.8.64
+[1m[92m  Downloaded[0m winnow v0.7.15
+[1m[92m  Downloaded[0m syn v2.0.119
+[1m[92m  Downloaded[0m zerocopy v0.8.64
+[1m[92m  Downloaded[0m equivalent v1.0.3
+[1m[92m  Downloaded[0m lock_api v0.4.14
+[1m[92m  Downloaded[0m tokio v1.54.1
+[1m[92m  Downloaded[0m async-trait v0.1.92
+[1m[92m  Downloaded[0m futures-lite v1.13.0
+[1m[92m  Downloaded[0m zeromq-src v0.2.6+4.3.4
+[1m[92m  Downloaded[0m oorandom v11.1.5
+[1m[92m  Downloaded[0m plotters-svg v0.3.7
+[1m[92m  Downloaded[0m futures-io v0.3.34
+[1m[92m  Downloaded[0m itoa v1.0.19
+[1m[92m  Downloaded[0m serde_spanned v0.6.9
+[1m[92m  Downloaded[0m futures-task v0.3.34
+[1m[92m  Downloaded[0m plotters-backend v0.3.7
+[1m[92m  Downloaded[0m scopeguard v1.2.0
+[1m[92m  Downloaded[0m asynchronous-codec v0.7.0
+[1m[92m  Downloaded[0m jobserver v0.1.35
+[1m[92m  Downloaded[0m parking_lot v0.12.5
+[1m[92m  Downloaded[0m pin-project-lite v0.2.18
+[1m[92m  Downloaded[0m pretty_env_logger v0.5.0
+[1m[92m  Downloaded[0m slab v0.4.12
+[1m[92m  Downloaded[0m futures-executor v0.3.34
+[1m[92m  Downloaded[0m shlex v2.0.1
+[1m[92m  Downloaded[0m autocfg v1.5.1
+[1m[92m  Downloaded[0m cfg-expr v0.15.8
+[1m[92m  Downloaded[0m cfg-if v1.0.5
+[1m[92m  Downloaded[0m humantime v2.4.0
+[1m[92m  Downloaded[0m iana-time-zone v0.1.65
+[1m[92m  Downloaded[0m pkg-config v0.3.34
+[1m[92m  Downloaded[0m ppv-lite86 v0.2.21
+[1m[92m  Downloaded[0m quote v1.0.47
+[1m[92m  Downloaded[0m rand_chacha v0.9.0
+[1m[92m  Downloaded[0m rand_core v0.9.5
+[1m[92m  Downloaded[0m signal-hook-registry v1.4.8
+[1m[92m  Downloaded[0m smallvec v1.16.6
+[1m[92m  Downloaded[0m bitflags v1.3.2
+[1m[92m  Downloaded[0m ciborium v0.2.2
+[1m[92m  Downloaded[0m log v0.4.35
+[1m[92m  Downloaded[0m proc-macro2 v1.0.107
 [1m[92m  Downloaded[0m serde_core v1.0.229
-[1m[92m  Downloaded[0m sdd v4.10.1
-[1m[92m  Downloaded[0m clap_builder v4.6.7
-[1m[92m  Downloaded[0m num-traits v0.2.19
-[1m[92m  Downloaded[0m bytes v1.12.1
-[1m[92m  Downloaded[0m clap v4.6.7
-[1m[92m  Downloaded[0m indexmap v2.14.2
+[1m[92m  Downloaded[0m serde_derive v1.0.229
+[1m[92m  Downloaded[0m getrandom v0.4.3
+[1m[92m  Downloaded[0m half v2.7.1
+[1m[92m  Downloaded[0m parking_lot_core v0.9.12
+[1m[92m  Downloaded[0m rayon-core v1.13.0
+[1m[92m  Downloaded[0m saa v5.6.4
+[1m[92m  Downloaded[0m sdd v4.10.3
+[1m[92m  Downloaded[0m bytes v1.12.2
+[1m[92m  Downloaded[0m serde v1.0.229
+[1m[92m  Downloaded[0m itertools v0.10.5
 [1m[92m  Downloaded[0m mio v1.2.5
 [1m[92m  Downloaded[0m rand v0.9.5
-[1m[92m  Downloaded[0m serde v1.0.229
-[1m[92m  Downloaded[0m criterion v0.5.1
-[1m[92m  Downloaded[0m regex v1.13.1
-[1m[92m  Downloaded[0m hashbrown v0.17.1
-[1m[92m  Downloaded[0m serde_json v1.0.154
+[1m[92m  Downloaded[0m cc v1.11.3
+[1m[92m  Downloaded[0m hashbrown v0.17.2
+[1m[92m  Downloaded[0m plotters v0.3.7
 [1m[92m  Downloaded[0m rayon v1.12.0
-[1m[92m  Downloaded[0m scc v3.8.8
-[1m[92m  Downloaded[0m cc v1.11.2
+[1m[92m  Downloaded[0m regex v1.13.2
+[1m[92m  Downloaded[0m serde_json v1.0.154
+[1m[92m  Downloaded[0m scc v3.9.2
 [1m[92m  Downloaded[0m futures-util v0.3.34
-[1m[92m  Downloaded[0m chrono v0.4.45
-[1m[92m  Downloaded[0m regex-syntax v0.8.11
-[1m[92m  Downloaded[0m regex-automata v0.4.18
+[1m[92m  Downloaded[0m regex-syntax v0.8.12
+[1m[92m  Downloaded[0m regex-automata v0.4.19
 [1m[92m  Downloaded[0m libc v0.2.191
-[1m[92m   Compiling[0m proc-macro2 v1.0.107
 [1m[92m   Compiling[0m libc v0.2.191
-[1m[92m   Compiling[0m quote v1.0.47
+[1m[92m   Compiling[0m proc-macro2 v1.0.107
 [1m[92m   Compiling[0m unicode-ident v1.0.27
+[1m[92m   Compiling[0m quote v1.0.47
 [1m[92m   Compiling[0m memchr v2.8.3
 [1m[92m   Compiling[0m cfg-if v1.0.5
 [1m[92m   Compiling[0m serde_core v1.0.229
 [1m[92m   Compiling[0m serde v1.0.229
-[1m[92m   Compiling[0m zerocopy v0.8.63
+[1m[92m   Compiling[0m zerocopy v0.8.64
+[1m[92m   Compiling[0m pin-project-lite v0.2.18
+[1m[92m   Compiling[0m hashbrown v0.17.2
+[1m[92m   Compiling[0m equivalent v1.0.3
 [1m[92m   Compiling[0m syn v3.0.10
 [1m[92m   Compiling[0m syn v2.0.119
-[1m[92m   Compiling[0m pin-project-lite v0.2.17
-[1m[92m   Compiling[0m crossbeam-utils v0.8.23
-[1m[92m   Compiling[0m hashbrown v0.17.1
-[1m[92m   Compiling[0m equivalent v1.0.3
-[1m[92m   Compiling[0m target-lexicon v0.12.16
 [1m[92m   Compiling[0m futures-core v0.3.34
+[1m[92m   Compiling[0m target-lexicon v0.12.16
+[1m[92m   Compiling[0m crossbeam-utils v0.8.23
 [1m[92m   Compiling[0m indexmap v2.14.2
 [1m[92m   Compiling[0m serde_spanned v0.6.9
 [1m[92m   Compiling[0m toml_datetime v0.6.11
-[1m[92m   Compiling[0m futures-io v0.3.34
 [1m[92m   Compiling[0m winnow v0.7.15
+[1m[92m   Compiling[0m futures-io v0.3.34
 [1m[92m   Compiling[0m same-file v1.0.6
-[1m[92m   Compiling[0m walkdir v2.5.0
+[1m[92m   Compiling[0m walkdir v2.5.1
 [1m[92m   Compiling[0m jobserver v0.1.35
-[1m[92m   Compiling[0m zerocopy-derive v0.8.63
+[1m[92m   Compiling[0m zerocopy-derive v0.8.64
 [1m[92m   Compiling[0m toml_edit v0.22.27
-[1m[92m   Compiling[0m futures-sink v0.3.34
-[1m[92m   Compiling[0m smallvec v1.16.5
 [1m[92m   Compiling[0m find-msvc-tools v0.1.15
+[1m[92m   Compiling[0m futures-sink v0.3.34
 [1m[92m   Compiling[0m shlex v2.0.1
 [1m[92m   Compiling[0m autocfg v1.5.1
+[1m[92m   Compiling[0m smallvec v1.16.6
 [1m[92m   Compiling[0m log v0.4.35
 [1m[92m   Compiling[0m dircpy v0.3.21
 [1m[92m   Compiling[0m num-traits v0.2.19
-[1m[92m   Compiling[0m cc v1.11.2
 [1m[92m   Compiling[0m cfg-expr v0.15.8
-[1m[92m   Compiling[0m aho-corasick v1.1.5
+[1m[92m   Compiling[0m cc v1.11.3
 [1m[92m   Compiling[0m toml v0.8.23
-[1m[92m   Compiling[0m version-compare v0.2.1
-[1m[92m   Compiling[0m getrandom v0.3.4
+[1m[92m   Compiling[0m aho-corasick v1.1.5
 [1m[92m   Compiling[0m crossbeam-epoch v0.9.21
-[1m[92m   Compiling[0m parking_lot_core v0.9.12
 [1m[92m   Compiling[0m pkg-config v0.3.34
 [1m[92m   Compiling[0m heck v0.5.0
-[1m[92m   Compiling[0m regex-syntax v0.8.11
+[1m[92m   Compiling[0m regex-syntax v0.8.12
+[1m[92m   Compiling[0m version-compare v0.2.1
+[1m[92m   Compiling[0m getrandom v0.3.4
+[1m[92m   Compiling[0m parking_lot_core v0.9.12
 [1m[92m   Compiling[0m system-deps v6.2.2
 [1m[92m   Compiling[0m zeromq-src v0.2.6+4.3.4
-[1m[92m   Compiling[0m regex-automata v0.4.18
+[1m[92m   Compiling[0m regex-automata v0.4.19
 [1m[92m   Compiling[0m futures-channel v0.3.34
 [1m[92m   Compiling[0m futures-macro v0.3.34
-[1m[92m   Compiling[0m zmij v1.0.23
 [1m[92m   Compiling[0m scopeguard v1.2.0
 [1m[92m   Compiling[0m futures-task v0.3.34
-[1m[92m   Compiling[0m crossbeam-deque v0.8.8
 [1m[92m   Compiling[0m slab v0.4.12
+[1m[92m   Compiling[0m crossbeam-deque v0.8.8
+[1m[92m   Compiling[0m zmij v1.0.23
 [1m[92m   Compiling[0m futures-util v0.3.34
 [1m[92m   Compiling[0m lock_api v0.4.14
-[1m[92m   Compiling[0m regex v1.13.1
+[1m[92m   Compiling[0m regex v1.13.2
 [1m[92m   Compiling[0m zmq-sys2 v0.3.0
 [1m[92m   Compiling[0m serde_derive v1.0.229
 [1m[92m   Compiling[0m errno v0.3.15
-[1m[92m   Compiling[0m serde_json v1.0.154
+[1m[92m   Compiling[0m bytes v1.12.2
 [1m[92m   Compiling[0m getrandom v0.4.3
-[1m[92m   Compiling[0m bytes v1.12.1
-[1m[92m   Compiling[0m either v1.19.0
+[1m[92m   Compiling[0m serde_json v1.0.154
 [1m[92m   Compiling[0m rayon-core v1.13.0
+[1m[92m   Compiling[0m either v1.19.0
 [1m[92m   Compiling[0m signal-hook-registry v1.4.8
 [1m[92m   Compiling[0m rand_core v0.9.5
 [1m[92m   Compiling[0m parking_lot v0.12.5
 [1m[92m   Compiling[0m half v2.7.1
 [1m[92m   Compiling[0m ppv-lite86 v0.2.21
 [1m[92m   Compiling[0m tokio-macros v2.7.2
-[1m[92m   Compiling[0m socket2 v0.6.5
-[1m[92m   Compiling[0m is-terminal v0.4.17
 [1m[92m   Compiling[0m mio v1.2.5
-[1m[92m   Compiling[0m thiserror v1.0.69
-[1m[92m   Compiling[0m anstyle v1.0.14
-[1m[92m   Compiling[0m ciborium-io v0.2.2
-[1m[92m   Compiling[0m plotters-backend v0.3.7
-[1m[92m   Compiling[0m clap_lex v1.1.1
+[1m[92m   Compiling[0m is-terminal v0.4.17
+[1m[92m   Compiling[0m socket2 v0.6.5
 [1m[92m   Compiling[0m itoa v1.0.19
-[1m[92m   Compiling[0m plotters-svg v0.3.7
+[1m[92m   Compiling[0m anstyle v1.0.14
+[1m[92m   Compiling[0m thiserror v1.0.69
+[1m[92m   Compiling[0m ciborium-io v0.2.2
+[1m[92m   Compiling[0m clap_lex v1.1.2
+[1m[92m   Compiling[0m plotters-backend v0.3.7
 [1m[92m   Compiling[0m clap_builder v4.6.7
+[1m[92m   Compiling[0m plotters-svg v0.3.7
 [1m[92m   Compiling[0m ciborium-ll v0.2.2
 [1m[92m   Compiling[0m tokio v1.54.1
 [1m[92m   Compiling[0m rand_chacha v0.9.0
 [1m[92m   Compiling[0m itertools v0.10.5
 [1m[92m   Compiling[0m futures-executor v0.3.34
 [1m[92m   Compiling[0m thiserror-impl v1.0.69
-[1m[92m   Compiling[0m zmq2 v0.5.0
+[1m[92m   Compiling[0m humantime v2.4.0
+[1m[92m   Compiling[0m sdd v4.10.3
+[1m[92m   Compiling[0m waker-fn v1.2.0
 [1m[92m   Compiling[0m once_cell v1.21.4
 [1m[92m   Compiling[0m cast v0.3.0
+[1m[92m   Compiling[0m zmq2 v0.5.0
 [1m[92m   Compiling[0m termcolor v1.4.1
-[1m[92m   Compiling[0m saa v5.6.4
-[1m[92m   Compiling[0m sdd v4.10.1
-[1m[92m   Compiling[0m parking v2.2.1
-[1m[92m   Compiling[0m humantime v2.4.0
 [1m[92m   Compiling[0m fastrand v1.9.0
-[1m[92m   Compiling[0m waker-fn v1.2.0
+[1m[92m   Compiling[0m parking v2.2.1
+[1m[92m   Compiling[0m saa v5.6.4
 [1m[92m   Compiling[0m futures-lite v1.13.0
-[1m[92m   Compiling[0m scc v3.8.8
+[1m[92m   Compiling[0m scc v3.9.2
 [1m[92m   Compiling[0m env_logger v0.10.2
 [1m[92m   Compiling[0m criterion-plot v0.5.0
-[1m[92m   Compiling[0m tokio-util v0.7.20
 [1m[92m   Compiling[0m futures v0.3.34
-[1m[92m   Compiling[0m uuid v1.29.2
+[1m[92m   Compiling[0m uuid v1.29.3
 [1m[92m   Compiling[0m rayon v1.12.0
+[1m[92m   Compiling[0m tokio-util v0.7.20
 [1m[92m   Compiling[0m rand v0.9.5
-[1m[92m   Compiling[0m ciborium v0.2.2
-[1m[92m   Compiling[0m clap v4.6.7
 [1m[92m   Compiling[0m tinytemplate v1.2.1
+[1m[92m   Compiling[0m clap v4.6.9
+[1m[92m   Compiling[0m ciborium v0.2.2
 [1m[92m   Compiling[0m plotters v0.3.7
 [1m[92m   Compiling[0m asynchronous-codec v0.7.0
 [1m[92m   Compiling[0m crossbeam-queue v0.3.14
-[1m[92m   Compiling[0m async-dispatcher-macros v0.1.1
 [1m[92m   Compiling[0m async-trait v0.1.92
-[1m[92m   Compiling[0m iana-time-zone v0.1.65
-[1m[92m   Compiling[0m oorandom v11.1.5
+[1m[92m   Compiling[0m async-dispatcher-macros v0.1.1
 [1m[92m   Compiling[0m bitflags v1.3.2
-[1m[92m   Compiling[0m anes v0.1.6
+[1m[92m   Compiling[0m oorandom v11.1.5
 [1m[92m   Compiling[0m async-task v4.7.1
-[1m[92m   Compiling[0m criterion v0.5.1
-[1m[92m   Compiling[0m async-dispatcher v0.1.2
+[1m[92m   Compiling[0m anes v0.1.6
+[1m[92m   Compiling[0m iana-time-zone v0.1.65
 [1m[92m   Compiling[0m zeromq v0.6.0-pre.1 (/home/runner/work/zmq.rs/zmq.rs)
 [1m[92m   Compiling[0m chrono v0.4.45
+[1m[92m   Compiling[0m criterion v0.5.1
+[1m[92m   Compiling[0m async-dispatcher v0.1.2
 [1m[92m   Compiling[0m pretty_env_logger v0.5.0
 [1m[92m   Compiling[0m hex v0.4.3
-[1m[92m    Finished[0m `bench` profile [optimized] target(s) in 50.82s
-[1m[92m     Running[0m benches/compare_libzmq.rs (target/release/build/zeromq/cd7186822dc379ad/out/compare_libzmq-cd7186822dc379ad)
+[1m[92m    Finished[0m `bench` profile [optimized] target(s) in 54.59s
+[1m[92m     Running[0m benches/compare_libzmq.rs (target/release/build/zeromq/f2057e57f3c212b5/out/compare_libzmq-f2057e57f3c212b5)
 Gnuplot not found, using plotters backend
 Benchmarking libzmq/pub_sub/tcp/subs=1/16
 Benchmarking libzmq/pub_sub/tcp/subs=1/16: Warming up for 2.0000 s
-Benchmarking libzmq/pub_sub/tcp/subs=1/16: Collecting 20 samples in estimated 10.000 s (220k iterations)
+Benchmarking libzmq/pub_sub/tcp/subs=1/16: Collecting 20 samples in estimated 10.004 s (217k iterations)
 Benchmarking libzmq/pub_sub/tcp/subs=1/16: Analyzing
 libzmq/pub_sub/tcp/subs=1/16
-                        time:   [45.015 µs 45.239 µs 45.528 µs]
-                        thrpt:  [343.19 KiB/s 345.39 KiB/s 347.11 KiB/s]
-Found 2 outliers among 20 measurements (10.00%)
-  2 (10.00%) high mild
+                        time:   [45.932 µs 46.147 µs 46.371 µs]
+                        thrpt:  [336.96 KiB/s 338.59 KiB/s 340.18 KiB/s]
 Benchmarking libzmq/pub_sub/tcp/subs=1/256
 Benchmarking libzmq/pub_sub/tcp/subs=1/256: Warming up for 2.0000 s
-Benchmarking libzmq/pub_sub/tcp/subs=1/256: Collecting 20 samples in estimated 10.008 s (218k iterations)
+Benchmarking libzmq/pub_sub/tcp/subs=1/256: Collecting 20 samples in estimated 10.004 s (214k iterations)
 Benchmarking libzmq/pub_sub/tcp/subs=1/256: Analyzing
 libzmq/pub_sub/tcp/subs=1/256
-                        time:   [45.898 µs 46.123 µs 46.327 µs]
-                        thrpt:  [5.2700 MiB/s 5.2933 MiB/s 5.3192 MiB/s]
-Found 1 outliers among 20 measurements (5.00%)
-  1 (5.00%) high mild
+                        time:   [46.884 µs 47.028 µs 47.145 µs]
+                        thrpt:  [5.1785 MiB/s 5.1914 MiB/s 5.2074 MiB/s]
 Benchmarking libzmq/pub_sub/tcp/subs=1/4096
 Benchmarking libzmq/pub_sub/tcp/subs=1/4096: Warming up for 2.0000 s
-Benchmarking libzmq/pub_sub/tcp/subs=1/4096: Collecting 20 samples in estimated 10.007 s (214k iterations)
+Benchmarking libzmq/pub_sub/tcp/subs=1/4096: Collecting 20 samples in estimated 10.002 s (209k iterations)
 Benchmarking libzmq/pub_sub/tcp/subs=1/4096: Analyzing
 libzmq/pub_sub/tcp/subs=1/4096
-                        time:   [46.547 µs 46.765 µs 47.034 µs]
-                        thrpt:  [83.051 MiB/s 83.530 MiB/s 83.921 MiB/s]
-Benchmarking libzmq/pub_sub/tcp/subs=1/65536
-Benchmarking libzmq/pub_sub/tcp/subs=1/65536: Warming up for 2.0000 s
-Benchmarking libzmq/pub_sub/tcp/subs=1/65536: Collecting 20 samples in estimated 10.000 s (148k iterations)
-Benchmarking libzmq/pub_sub/tcp/subs=1/65536: Analyzing
-libzmq/pub_sub/tcp/subs=1/65536
-                        time:   [65.988 µs 66.243 µs 66.528 µs]
-                        thrpt:  [939.45 MiB/s 943.49 MiB/s 947.14 MiB/s]
+                        time:   [47.310 µs 47.484 µs 47.660 µs]
+                        thrpt:  [81.961 MiB/s 82.264 MiB/s 82.568 MiB/s]
 Found 1 outliers among 20 measurements (5.00%)
   1 (5.00%) high mild
+Benchmarking libzmq/pub_sub/tcp/subs=1/65536
+Benchmarking libzmq/pub_sub/tcp/subs=1/65536: Warming up for 2.0000 s
+Benchmarking libzmq/pub_sub/tcp/subs=1/65536: Collecting 20 samples in estimated 10.004 s (142k iterations)
+Benchmarking libzmq/pub_sub/tcp/subs=1/65536: Analyzing
+libzmq/pub_sub/tcp/subs=1/65536
+                        time:   [68.939 µs 69.558 µs 70.339 µs]
+                        thrpt:  [888.55 MiB/s 898.53 MiB/s 906.60 MiB/s]
+Found 2 outliers among 20 measurements (10.00%)
+  2 (10.00%) high mild
 
 Benchmarking libzmq/pub_sub/tcp/subs=8/16
 Benchmarking libzmq/pub_sub/tcp/subs=8/16: Warming up for 2.0000 s
-Benchmarking libzmq/pub_sub/tcp/subs=8/16: Collecting 20 samples in estimated 10.029 s (62k iterations)
+Benchmarking libzmq/pub_sub/tcp/subs=8/16: Collecting 20 samples in estimated 10.011 s (58k iterations)
 Benchmarking libzmq/pub_sub/tcp/subs=8/16: Analyzing
 libzmq/pub_sub/tcp/subs=8/16
-                        time:   [161.37 µs 162.17 µs 163.08 µs]
-                        thrpt:  [766.47 KiB/s 770.80 KiB/s 774.59 KiB/s]
+                        time:   [170.30 µs 171.56 µs 172.59 µs]
+                        thrpt:  [724.28 KiB/s 728.61 KiB/s 733.98 KiB/s]
 Benchmarking libzmq/pub_sub/tcp/subs=8/256
 Benchmarking libzmq/pub_sub/tcp/subs=8/256: Warming up for 2.0000 s
-Benchmarking libzmq/pub_sub/tcp/subs=8/256: Collecting 20 samples in estimated 10.018 s (62k iterations)
+Benchmarking libzmq/pub_sub/tcp/subs=8/256: Collecting 20 samples in estimated 10.005 s (59k iterations)
 Benchmarking libzmq/pub_sub/tcp/subs=8/256: Analyzing
 libzmq/pub_sub/tcp/subs=8/256
-                        time:   [161.19 µs 161.84 µs 162.45 µs]
-                        thrpt:  [12.023 MiB/s 12.068 MiB/s 12.117 MiB/s]
-Found 1 outliers among 20 measurements (5.00%)
-  1 (5.00%) low mild
+                        time:   [169.98 µs 171.04 µs 172.24 µs]
+                        thrpt:  [11.340 MiB/s 11.419 MiB/s 11.491 MiB/s]
 Benchmarking libzmq/pub_sub/tcp/subs=8/4096
 Benchmarking libzmq/pub_sub/tcp/subs=8/4096: Warming up for 2.0000 s
-Benchmarking libzmq/pub_sub/tcp/subs=8/4096: Collecting 20 samples in estimated 10.022 s (59k iterations)
+Benchmarking libzmq/pub_sub/tcp/subs=8/4096: Collecting 20 samples in estimated 10.005 s (58k iterations)
 Benchmarking libzmq/pub_sub/tcp/subs=8/4096: Analyzing
 libzmq/pub_sub/tcp/subs=8/4096
-                        time:   [168.67 µs 170.87 µs 172.64 µs]
-                        thrpt:  [181.02 MiB/s 182.88 MiB/s 185.28 MiB/s]
+                        time:   [175.43 µs 177.46 µs 179.33 µs]
+                        thrpt:  [174.26 MiB/s 176.09 MiB/s 178.14 MiB/s]
+Found 1 outliers among 20 measurements (5.00%)
+  1 (5.00%) low mild
 Benchmarking libzmq/pub_sub/tcp/subs=8/65536
 Benchmarking libzmq/pub_sub/tcp/subs=8/65536: Warming up for 2.0000 s
-Benchmarking libzmq/pub_sub/tcp/subs=8/65536: Collecting 20 samples in estimated 10.029 s (32k iterations)
+Benchmarking libzmq/pub_sub/tcp/subs=8/65536: Collecting 20 samples in estimated 10.027 s (31k iterations)
 Benchmarking libzmq/pub_sub/tcp/subs=8/65536: Analyzing
 libzmq/pub_sub/tcp/subs=8/65536
-                        time:   [305.46 µs 308.08 µs 310.46 µs]
-                        thrpt:  [1.5728 GiB/s 1.5849 GiB/s 1.5985 GiB/s]
+                        time:   [313.33 µs 315.70 µs 318.52 µs]
+                        thrpt:  [1.5329 GiB/s 1.5467 GiB/s 1.5584 GiB/s]
 
 Benchmarking libzmq/pub_sub/ipc/subs=1/16
 Benchmarking libzmq/pub_sub/ipc/subs=1/16: Warming up for 2.0000 s
-Benchmarking libzmq/pub_sub/ipc/subs=1/16: Collecting 20 samples in estimated 10.005 s (265k iterations)
+Benchmarking libzmq/pub_sub/ipc/subs=1/16: Collecting 20 samples in estimated 10.002 s (261k iterations)
 Benchmarking libzmq/pub_sub/ipc/subs=1/16: Analyzing
 libzmq/pub_sub/ipc/subs=1/16
-                        time:   [37.466 µs 37.650 µs 37.813 µs]
-                        thrpt:  [413.21 KiB/s 415.00 KiB/s 417.04 KiB/s]
+                        time:   [38.168 µs 38.365 µs 38.549 µs]
+                        thrpt:  [405.32 KiB/s 407.27 KiB/s 409.38 KiB/s]
 Found 1 outliers among 20 measurements (5.00%)
   1 (5.00%) high mild
 Benchmarking libzmq/pub_sub/ipc/subs=1/256
 Benchmarking libzmq/pub_sub/ipc/subs=1/256: Warming up for 2.0000 s
-Benchmarking libzmq/pub_sub/ipc/subs=1/256: Collecting 20 samples in estimated 10.007 s (259k iterations)
+Benchmarking libzmq/pub_sub/ipc/subs=1/256: Collecting 20 samples in estimated 10.007 s (254k iterations)
 Benchmarking libzmq/pub_sub/ipc/subs=1/256: Analyzing
 libzmq/pub_sub/ipc/subs=1/256
-                        time:   [38.464 µs 38.594 µs 38.718 µs]
-                        thrpt:  [6.3056 MiB/s 6.3259 MiB/s 6.3472 MiB/s]
-Found 2 outliers among 20 measurements (10.00%)
-  1 (5.00%) low mild
-  1 (5.00%) high severe
+                        time:   [39.022 µs 39.154 µs 39.287 µs]
+                        thrpt:  [6.2143 MiB/s 6.2355 MiB/s 6.2565 MiB/s]
 Benchmarking libzmq/pub_sub/ipc/subs=1/4096
 Benchmarking libzmq/pub_sub/ipc/subs=1/4096: Warming up for 2.0000 s
-Benchmarking libzmq/pub_sub/ipc/subs=1/4096: Collecting 20 samples in estimated 10.006 s (244k iterations)
+Benchmarking libzmq/pub_sub/ipc/subs=1/4096: Collecting 20 samples in estimated 10.007 s (243k iterations)
 Benchmarking libzmq/pub_sub/ipc/subs=1/4096: Analyzing
 libzmq/pub_sub/ipc/subs=1/4096
-                        time:   [40.268 µs 40.452 µs 40.654 µs]
-                        thrpt:  [96.084 MiB/s 96.565 MiB/s 97.006 MiB/s]
+                        time:   [40.648 µs 40.854 µs 41.070 µs]
+                        thrpt:  [95.113 MiB/s 95.614 MiB/s 96.099 MiB/s]
 Found 1 outliers among 20 measurements (5.00%)
-  1 (5.00%) low mild
+  1 (5.00%) high mild
 Benchmarking libzmq/pub_sub/ipc/subs=1/65536
 Benchmarking libzmq/pub_sub/ipc/subs=1/65536: Warming up for 2.0000 s
-Benchmarking libzmq/pub_sub/ipc/subs=1/65536: Collecting 20 samples in estimated 10.012 s (176k iterations)
+Benchmarking libzmq/pub_sub/ipc/subs=1/65536: Collecting 20 samples in estimated 10.003 s (175k iterations)
 Benchmarking libzmq/pub_sub/ipc/subs=1/65536: Analyzing
 libzmq/pub_sub/ipc/subs=1/65536
-                        time:   [55.897 µs 56.198 µs 56.539 µs]
-                        thrpt:  [1.0795 GiB/s 1.0861 GiB/s 1.0919 GiB/s]
+                        time:   [56.230 µs 56.356 µs 56.479 µs]
+                        thrpt:  [1.0807 GiB/s 1.0830 GiB/s 1.0855 GiB/s]
 
 Benchmarking libzmq/pub_sub/ipc/subs=8/16
 Benchmarking libzmq/pub_sub/ipc/subs=8/16: Warming up for 2.0000 s
-Benchmarking libzmq/pub_sub/ipc/subs=8/16: Collecting 20 samples in estimated 10.006 s (90k iterations)
+Benchmarking libzmq/pub_sub/ipc/subs=8/16: Collecting 20 samples in estimated 10.017 s (87k iterations)
 Benchmarking libzmq/pub_sub/ipc/subs=8/16: Analyzing
 libzmq/pub_sub/ipc/subs=8/16
-                        time:   [110.16 µs 110.54 µs 110.97 µs]
-                        thrpt:  [1.1001 MiB/s 1.1043 MiB/s 1.1082 MiB/s]
+                        time:   [112.75 µs 113.15 µs 113.52 µs]
+                        thrpt:  [1.0754 MiB/s 1.0788 MiB/s 1.0826 MiB/s]
 Benchmarking libzmq/pub_sub/ipc/subs=8/256
 Benchmarking libzmq/pub_sub/ipc/subs=8/256: Warming up for 2.0000 s
-Benchmarking libzmq/pub_sub/ipc/subs=8/256: Collecting 20 samples in estimated 10.011 s (90k iterations)
+Benchmarking libzmq/pub_sub/ipc/subs=8/256: Collecting 20 samples in estimated 10.016 s (88k iterations)
 Benchmarking libzmq/pub_sub/ipc/subs=8/256: Analyzing
 libzmq/pub_sub/ipc/subs=8/256
-                        time:   [110.67 µs 111.16 µs 111.65 µs]
-                        thrpt:  [17.494 MiB/s 17.570 MiB/s 17.649 MiB/s]
+                        time:   [113.54 µs 113.90 µs 114.29 µs]
+                        thrpt:  [17.090 MiB/s 17.148 MiB/s 17.202 MiB/s]
 Benchmarking libzmq/pub_sub/ipc/subs=8/4096
 Benchmarking libzmq/pub_sub/ipc/subs=8/4096: Warming up for 2.0000 s
-Benchmarking libzmq/pub_sub/ipc/subs=8/4096: Collecting 20 samples in estimated 10.010 s (81k iterations)
+Benchmarking libzmq/pub_sub/ipc/subs=8/4096: Collecting 20 samples in estimated 10.026 s (79k iterations)
 Benchmarking libzmq/pub_sub/ipc/subs=8/4096: Analyzing
 libzmq/pub_sub/ipc/subs=8/4096
-                        time:   [121.56 µs 122.70 µs 123.92 µs]
-                        thrpt:  [252.18 MiB/s 254.69 MiB/s 257.07 MiB/s]
+                        time:   [126.22 µs 126.83 µs 127.49 µs]
+                        thrpt:  [245.12 MiB/s 246.40 MiB/s 247.58 MiB/s]
 Benchmarking libzmq/pub_sub/ipc/subs=8/65536
 Benchmarking libzmq/pub_sub/ipc/subs=8/65536: Warming up for 2.0000 s
-Benchmarking libzmq/pub_sub/ipc/subs=8/65536: Collecting 20 samples in estimated 10.006 s (41k iterations)
+Benchmarking libzmq/pub_sub/ipc/subs=8/65536: Collecting 20 samples in estimated 10.025 s (39k iterations)
 Benchmarking libzmq/pub_sub/ipc/subs=8/65536: Analyzing
 libzmq/pub_sub/ipc/subs=8/65536
-                        time:   [243.23 µs 245.35 µs 247.80 µs]
-                        thrpt:  [1.9704 GiB/s 1.9902 GiB/s 2.0075 GiB/s]
+                        time:   [248.88 µs 250.88 µs 253.13 µs]
+                        thrpt:  [1.9289 GiB/s 1.9463 GiB/s 1.9619 GiB/s]
+Found 2 outliers among 20 measurements (10.00%)
+  2 (10.00%) high mild
 
