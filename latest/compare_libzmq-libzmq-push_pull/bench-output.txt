@@ -3,112 +3,143 @@
 [1m[92m      Adding[0m criterion v0.5.1 [1m[33m(available: v0.8.2)[0m
 [1m[92m      Adding[0m parking_lot v0.12.5 [1m[33m(available: v0.13.0)[0m
 [1m[92m      Adding[0m pretty_env_logger v0.5.0 [1m[33m(available: v0.6.0)[0m
-[1m[92m      Adding[0m rand v0.9.5 [1m[33m(available: v0.10.4)[0m
+[1m[92m      Adding[0m rand v0.9.5 [1m[33m(available: v0.10.5)[0m
 [1m[92m      Adding[0m thiserror v1.0.69 [1m[33m(available: v2.0.21)[0m
 [1m[92m Downloading[0m crates ...
-[1m[92m  Downloaded[0m cc v1.13.0
+[1m[92m  Downloaded[0m find-msvc-tools v0.1.18
 [1m[92m  Downloaded[0m anstyle v1.0.15
-[1m[92m  Downloaded[0m find-msvc-tools v0.1.17
 [1m[92m  Downloaded[0m async-task v4.8.0
-[1m[92m  Downloaded[0m memchr v2.8.4
 [1m[92m  Downloaded[0m pin-project-lite v0.2.19
+[1m[92m  Downloaded[0m getrandom v0.4.4
+[1m[92m  Downloaded[0m mio v1.2.6
+[1m[92m  Downloaded[0m memchr v2.8.4
+[1m[92m  Downloaded[0m chrono v0.4.46
+[1m[92m  Downloaded[0m indexmap v2.15.0
+[1m[92m  Downloaded[0m cc v1.14.0
+[1m[92m  Downloaded[0m serde_core v1.0.230
+[1m[92m  Downloaded[0m serde v1.0.230
 [1m[92m  Downloaded[0m signal-hook-registry v1.4.9
+[1m[92m  Downloaded[0m serde_derive v1.0.230
+[1m[92m  Downloaded[0m sdd v4.10.4
+[1m[92m  Downloaded[0m saa v5.6.6
+[1m[92m  Downloaded[0m serde_json v1.0.157
+[1m[92m  Downloaded[0m scc v3.9.5
+[1m[92m  Downloaded[0m socket2 v0.6.7
+[1m[92m  Downloaded[0m tokio v1.54.2
 [1m[92m   Compiling[0m memchr v2.8.4
+[1m[92m   Compiling[0m serde_core v1.0.230
+[1m[92m   Compiling[0m serde v1.0.230
 [1m[92m   Compiling[0m pin-project-lite v0.2.19
-[1m[92m   Compiling[0m find-msvc-tools v0.1.17
-[1m[92m   Compiling[0m signal-hook-registry v1.4.9
+[1m[92m   Compiling[0m indexmap v2.15.0
+[1m[92m   Compiling[0m find-msvc-tools v0.1.18
+[1m[92m   Compiling[0m cc v1.14.0
 [1m[92m   Compiling[0m aho-corasick v1.1.5
-[1m[92m   Compiling[0m cc v1.13.0
-[1m[92m   Compiling[0m futures-util v0.3.34
-[1m[92m   Compiling[0m anstyle v1.0.15
-[1m[92m   Compiling[0m clap_builder v4.6.10
 [1m[92m   Compiling[0m zeromq-src v0.2.6+4.3.4
 [1m[92m   Compiling[0m regex-automata v0.4.19
-[1m[92m   Compiling[0m zmq-sys2 v0.3.0
-[1m[92m   Compiling[0m futures-executor v0.3.34
-[1m[92m   Compiling[0m serde_json v1.0.154
+[1m[92m   Compiling[0m serde_spanned v0.6.9
+[1m[92m   Compiling[0m toml_datetime v0.6.11
+[1m[92m   Compiling[0m futures-util v0.3.34
+[1m[92m   Compiling[0m toml_edit v0.22.27
+[1m[92m   Compiling[0m serde_derive v1.0.230
+[1m[92m   Compiling[0m toml v0.8.23
 [1m[92m   Compiling[0m regex v1.13.2
-[1m[92m   Compiling[0m tokio v1.54.1
+[1m[92m   Compiling[0m system-deps v6.2.2
+[1m[92m   Compiling[0m zmq-sys2 v0.3.0
+[1m[92m   Compiling[0m getrandom v0.4.4
+[1m[92m   Compiling[0m serde_json v1.0.157
+[1m[92m   Compiling[0m signal-hook-registry v1.4.9
+[1m[92m   Compiling[0m mio v1.2.6
+[1m[92m   Compiling[0m socket2 v0.6.7
+[1m[92m   Compiling[0m anstyle v1.0.15
+[1m[92m   Compiling[0m tokio v1.54.2
+[1m[92m   Compiling[0m clap_builder v4.6.10
+[1m[92m   Compiling[0m futures-executor v0.3.34
+[1m[92m   Compiling[0m saa v5.6.6
+[1m[92m   Compiling[0m sdd v4.10.4
 [1m[92m   Compiling[0m env_logger v0.10.2
 [1m[92m   Compiling[0m futures-lite v1.13.0
-[1m[92m   Compiling[0m tinytemplate v1.2.1
+[1m[92m   Compiling[0m scc v3.9.5
 [1m[92m   Compiling[0m futures v0.3.34
-[1m[92m   Compiling[0m asynchronous-codec v0.7.0
+[1m[92m   Compiling[0m uuid v1.29.3
+[1m[92m   Compiling[0m tokio-util v0.7.20
 [1m[92m   Compiling[0m clap v4.6.10
+[1m[92m   Compiling[0m ciborium v0.2.2
+[1m[92m   Compiling[0m tinytemplate v1.2.1
+[1m[92m   Compiling[0m asynchronous-codec v0.7.0
 [1m[92m   Compiling[0m async-task v4.8.0
 [1m[92m   Compiling[0m async-dispatcher v0.1.2
-[1m[92m   Compiling[0m tokio-util v0.7.20
+[1m[92m   Compiling[0m chrono v0.4.46
 [1m[92m   Compiling[0m criterion v0.5.1
 [1m[92m   Compiling[0m zeromq v0.6.0-pre.1 (/home/runner/work/zmq.rs/zmq.rs)
 [1m[92m   Compiling[0m pretty_env_logger v0.5.0
 [1m[92m   Compiling[0m zmq2 v0.5.0
-[1m[92m    Finished[0m `bench` profile [optimized] target(s) in 45.89s
-[1m[92m     Running[0m benches/compare_libzmq.rs (target/release/build/zeromq/ee848aece0a7a6fa/out/compare_libzmq-ee848aece0a7a6fa)
+[1m[92m    Finished[0m `bench` profile [optimized] target(s) in 54.78s
+[1m[92m     Running[0m benches/compare_libzmq.rs (target/release/build/zeromq/f24d757b39906210/out/compare_libzmq-f24d757b39906210)
 Gnuplot not found, using plotters backend
 Benchmarking libzmq/push_pull/tcp/16
 Benchmarking libzmq/push_pull/tcp/16: Warming up for 2.0000 s
-Benchmarking libzmq/push_pull/tcp/16: Collecting 30 samples in estimated 10.007 s (301k iterations)
+Benchmarking libzmq/push_pull/tcp/16: Collecting 30 samples in estimated 10.010 s (306k iterations)
 Benchmarking libzmq/push_pull/tcp/16: Analyzing
-libzmq/push_pull/tcp/16 time:   [32.729 µs 33.041 µs 33.341 µs]
-                        thrpt:  [468.64 KiB/s 472.89 KiB/s 477.41 KiB/s]
-Found 1 outliers among 30 measurements (3.33%)
-  1 (3.33%) high mild
+libzmq/push_pull/tcp/16 time:   [32.956 µs 33.303 µs 33.619 µs]
+                        thrpt:  [464.77 KiB/s 469.18 KiB/s 474.12 KiB/s]
 Benchmarking libzmq/push_pull/tcp/256
 Benchmarking libzmq/push_pull/tcp/256: Warming up for 2.0000 s
-Benchmarking libzmq/push_pull/tcp/256: Collecting 30 samples in estimated 10.001 s (302k iterations)
+Benchmarking libzmq/push_pull/tcp/256: Collecting 30 samples in estimated 10.014 s (300k iterations)
 Benchmarking libzmq/push_pull/tcp/256: Analyzing
 libzmq/push_pull/tcp/256
-                        time:   [33.522 µs 33.919 µs 34.301 µs]
-                        thrpt:  [7.1176 MiB/s 7.1977 MiB/s 7.2831 MiB/s]
+                        time:   [33.243 µs 33.531 µs 33.822 µs]
+                        thrpt:  [7.2184 MiB/s 7.2810 MiB/s 7.3441 MiB/s]
 Benchmarking libzmq/push_pull/tcp/4096
 Benchmarking libzmq/push_pull/tcp/4096: Warming up for 2.0000 s
-Benchmarking libzmq/push_pull/tcp/4096: Collecting 30 samples in estimated 10.006 s (289k iterations)
+Benchmarking libzmq/push_pull/tcp/4096: Collecting 30 samples in estimated 10.016 s (295k iterations)
 Benchmarking libzmq/push_pull/tcp/4096: Analyzing
 libzmq/push_pull/tcp/4096
-                        time:   [33.912 µs 34.184 µs 34.471 µs]
-                        thrpt:  [113.32 MiB/s 114.27 MiB/s 115.19 MiB/s]
+                        time:   [34.204 µs 34.497 µs 34.759 µs]
+                        thrpt:  [112.38 MiB/s 113.24 MiB/s 114.20 MiB/s]
 Benchmarking libzmq/push_pull/tcp/65536
 Benchmarking libzmq/push_pull/tcp/65536: Warming up for 2.0000 s
-Benchmarking libzmq/push_pull/tcp/65536: Collecting 30 samples in estimated 10.014 s (186k iterations)
+Benchmarking libzmq/push_pull/tcp/65536: Collecting 30 samples in estimated 10.003 s (180k iterations)
 Benchmarking libzmq/push_pull/tcp/65536: Analyzing
 libzmq/push_pull/tcp/65536
-                        time:   [54.111 µs 54.422 µs 54.679 µs]
-                        thrpt:  [1.1162 GiB/s 1.1215 GiB/s 1.1280 GiB/s]
+                        time:   [54.664 µs 55.179 µs 55.625 µs]
+                        thrpt:  [1.0973 GiB/s 1.1061 GiB/s 1.1166 GiB/s]
 Found 1 outliers among 30 measurements (3.33%)
-  1 (3.33%) low mild
+  1 (3.33%) high mild
 
 Benchmarking libzmq/push_pull/ipc/16
 Benchmarking libzmq/push_pull/ipc/16: Warming up for 2.0000 s
-Benchmarking libzmq/push_pull/ipc/16: Collecting 30 samples in estimated 10.011 s (423k iterations)
+Benchmarking libzmq/push_pull/ipc/16: Collecting 30 samples in estimated 10.003 s (423k iterations)
 Benchmarking libzmq/push_pull/ipc/16: Analyzing
-libzmq/push_pull/ipc/16 time:   [23.572 µs 23.652 µs 23.737 µs]
-                        thrpt:  [658.26 KiB/s 660.62 KiB/s 662.85 KiB/s]
+libzmq/push_pull/ipc/16 time:   [24.259 µs 24.694 µs 25.171 µs]
+                        thrpt:  [620.74 KiB/s 632.76 KiB/s 644.10 KiB/s]
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high mild
 Benchmarking libzmq/push_pull/ipc/256
 Benchmarking libzmq/push_pull/ipc/256: Warming up for 2.0000 s
-Benchmarking libzmq/push_pull/ipc/256: Collecting 30 samples in estimated 10.008 s (405k iterations)
+Benchmarking libzmq/push_pull/ipc/256: Collecting 30 samples in estimated 10.006 s (395k iterations)
 Benchmarking libzmq/push_pull/ipc/256: Analyzing
 libzmq/push_pull/ipc/256
-                        time:   [24.470 µs 24.565 µs 24.641 µs]
-                        thrpt:  [9.9078 MiB/s 9.9387 MiB/s 9.9769 MiB/s]
-Found 1 outliers among 30 measurements (3.33%)
+                        time:   [25.119 µs 25.699 µs 26.503 µs]
+                        thrpt:  [9.2118 MiB/s 9.5001 MiB/s 9.7192 MiB/s]
+Found 2 outliers among 30 measurements (6.67%)
   1 (3.33%) high mild
+  1 (3.33%) high severe
 Benchmarking libzmq/push_pull/ipc/4096
 Benchmarking libzmq/push_pull/ipc/4096: Warming up for 2.0000 s
-Benchmarking libzmq/push_pull/ipc/4096: Collecting 30 samples in estimated 10.011 s (372k iterations)
+Benchmarking libzmq/push_pull/ipc/4096: Collecting 30 samples in estimated 10.003 s (350k iterations)
 Benchmarking libzmq/push_pull/ipc/4096: Analyzing
 libzmq/push_pull/ipc/4096
-                        time:   [26.671 µs 26.753 µs 26.840 µs]
-                        thrpt:  [145.54 MiB/s 146.01 MiB/s 146.46 MiB/s]
+                        time:   [27.174 µs 27.661 µs 28.187 µs]
+                        thrpt:  [138.58 MiB/s 141.22 MiB/s 143.75 MiB/s]
 Found 1 outliers among 30 measurements (3.33%)
   1 (3.33%) high mild
 Benchmarking libzmq/push_pull/ipc/65536
 Benchmarking libzmq/push_pull/ipc/65536: Warming up for 2.0000 s
-Benchmarking libzmq/push_pull/ipc/65536: Collecting 30 samples in estimated 10.009 s (241k iterations)
+Benchmarking libzmq/push_pull/ipc/65536: Collecting 30 samples in estimated 10.010 s (226k iterations)
 Benchmarking libzmq/push_pull/ipc/65536: Analyzing
 libzmq/push_pull/ipc/65536
-                        time:   [41.555 µs 41.664 µs 41.771 µs]
-                        thrpt:  [1.4612 GiB/s 1.4649 GiB/s 1.4688 GiB/s]
-Found 4 outliers among 30 measurements (13.33%)
-  2 (6.67%) low mild
+                        time:   [43.001 µs 43.807 µs 44.853 µs]
+                        thrpt:  [1.3608 GiB/s 1.3933 GiB/s 1.4194 GiB/s]
+Found 2 outliers among 30 measurements (6.67%)
   2 (6.67%) high mild
 

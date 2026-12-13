@@ -3,113 +3,153 @@
 [1m[92m      Adding[0m criterion v0.5.1 [1m[33m(available: v0.8.2)[0m
 [1m[92m      Adding[0m parking_lot v0.12.5 [1m[33m(available: v0.13.0)[0m
 [1m[92m      Adding[0m pretty_env_logger v0.5.0 [1m[33m(available: v0.6.0)[0m
-[1m[92m      Adding[0m rand v0.9.5 [1m[33m(available: v0.10.4)[0m
+[1m[92m      Adding[0m rand v0.9.5 [1m[33m(available: v0.10.5)[0m
 [1m[92m      Adding[0m thiserror v1.0.69 [1m[33m(available: v2.0.21)[0m
 [1m[92m Downloading[0m crates ...
-[1m[92m  Downloaded[0m async-task v4.8.0
+[1m[92m  Downloaded[0m find-msvc-tools v0.1.18
 [1m[92m  Downloaded[0m anstyle v1.0.15
-[1m[92m  Downloaded[0m find-msvc-tools v0.1.17
-[1m[92m  Downloaded[0m cc v1.13.0
+[1m[92m  Downloaded[0m async-task v4.8.0
+[1m[92m  Downloaded[0m getrandom v0.4.4
+[1m[92m  Downloaded[0m chrono v0.4.46
+[1m[92m  Downloaded[0m indexmap v2.15.0
+[1m[92m  Downloaded[0m cc v1.14.0
 [1m[92m  Downloaded[0m memchr v2.8.4
+[1m[92m  Downloaded[0m mio v1.2.6
 [1m[92m  Downloaded[0m pin-project-lite v0.2.19
+[1m[92m  Downloaded[0m saa v5.6.6
+[1m[92m  Downloaded[0m serde_derive v1.0.230
+[1m[92m  Downloaded[0m serde v1.0.230
+[1m[92m  Downloaded[0m serde_core v1.0.230
 [1m[92m  Downloaded[0m signal-hook-registry v1.4.9
+[1m[92m  Downloaded[0m sdd v4.10.4
+[1m[92m  Downloaded[0m socket2 v0.6.7
+[1m[92m  Downloaded[0m serde_json v1.0.157
+[1m[92m  Downloaded[0m scc v3.9.5
+[1m[92m  Downloaded[0m tokio v1.54.2
 [1m[92m   Compiling[0m memchr v2.8.4
+[1m[92m   Compiling[0m serde_core v1.0.230
+[1m[92m   Compiling[0m serde v1.0.230
 [1m[92m   Compiling[0m pin-project-lite v0.2.19
-[1m[92m   Compiling[0m find-msvc-tools v0.1.17
-[1m[92m   Compiling[0m signal-hook-registry v1.4.9
+[1m[92m   Compiling[0m indexmap v2.15.0
+[1m[92m   Compiling[0m find-msvc-tools v0.1.18
 [1m[92m   Compiling[0m aho-corasick v1.1.5
-[1m[92m   Compiling[0m cc v1.13.0
+[1m[92m   Compiling[0m cc v1.14.0
+[1m[92m   Compiling[0m zeromq-src v0.2.6+4.3.4
+[1m[92m   Compiling[0m toml_datetime v0.6.11
+[1m[92m   Compiling[0m serde_spanned v0.6.9
+[1m[92m   Compiling[0m regex-automata v0.4.19
+[1m[92m   Compiling[0m toml_edit v0.22.27
 [1m[92m   Compiling[0m futures-util v0.3.34
+[1m[92m   Compiling[0m toml v0.8.23
+[1m[92m   Compiling[0m system-deps v6.2.2
+[1m[92m   Compiling[0m regex v1.13.2
+[1m[92m   Compiling[0m zmq-sys2 v0.3.0
+[1m[92m   Compiling[0m serde_derive v1.0.230
+[1m[92m   Compiling[0m getrandom v0.4.4
+[1m[92m   Compiling[0m serde_json v1.0.157
+[1m[92m   Compiling[0m signal-hook-registry v1.4.9
+[1m[92m   Compiling[0m socket2 v0.6.7
+[1m[92m   Compiling[0m mio v1.2.6
 [1m[92m   Compiling[0m anstyle v1.0.15
 [1m[92m   Compiling[0m clap_builder v4.6.10
-[1m[92m   Compiling[0m zeromq-src v0.2.6+4.3.4
-[1m[92m   Compiling[0m regex-automata v0.4.19
-[1m[92m   Compiling[0m zmq-sys2 v0.3.0
+[1m[92m   Compiling[0m tokio v1.54.2
 [1m[92m   Compiling[0m futures-executor v0.3.34
-[1m[92m   Compiling[0m regex v1.13.2
-[1m[92m   Compiling[0m serde_json v1.0.154
-[1m[92m   Compiling[0m tokio v1.54.1
-[1m[92m   Compiling[0m futures-lite v1.13.0
+[1m[92m   Compiling[0m sdd v4.10.4
+[1m[92m   Compiling[0m saa v5.6.6
+[1m[92m   Compiling[0m scc v3.9.5
 [1m[92m   Compiling[0m env_logger v0.10.2
-[1m[92m   Compiling[0m tinytemplate v1.2.1
-[1m[92m   Compiling[0m futures v0.3.34
-[1m[92m   Compiling[0m asynchronous-codec v0.7.0
-[1m[92m   Compiling[0m clap v4.6.10
-[1m[92m   Compiling[0m async-task v4.8.0
-[1m[92m   Compiling[0m criterion v0.5.1
+[1m[92m   Compiling[0m futures-lite v1.13.0
 [1m[92m   Compiling[0m tokio-util v0.7.20
-[1m[92m   Compiling[0m zeromq v0.6.0-pre.1 (/home/runner/work/zmq.rs/zmq.rs)
+[1m[92m   Compiling[0m futures v0.3.34
+[1m[92m   Compiling[0m uuid v1.29.3
+[1m[92m   Compiling[0m ciborium v0.2.2
+[1m[92m   Compiling[0m tinytemplate v1.2.1
+[1m[92m   Compiling[0m clap v4.6.10
+[1m[92m   Compiling[0m asynchronous-codec v0.7.0
+[1m[92m   Compiling[0m async-task v4.8.0
 [1m[92m   Compiling[0m async-dispatcher v0.1.2
+[1m[92m   Compiling[0m chrono v0.4.46
+[1m[92m   Compiling[0m criterion v0.5.1
+[1m[92m   Compiling[0m zeromq v0.6.0-pre.1 (/home/runner/work/zmq.rs/zmq.rs)
 [1m[92m   Compiling[0m pretty_env_logger v0.5.0
 [1m[92m   Compiling[0m zmq2 v0.5.0
-[1m[92m    Finished[0m `bench` profile [optimized] target(s) in 48.55s
-[1m[92m     Running[0m benches/compare_libzmq.rs (target/release/build/zeromq/ee848aece0a7a6fa/out/compare_libzmq-ee848aece0a7a6fa)
+[1m[92m    Finished[0m `bench` profile [optimized] target(s) in 49.48s
+[1m[92m     Running[0m benches/compare_libzmq.rs (target/release/build/zeromq/f24d757b39906210/out/compare_libzmq-f24d757b39906210)
 Gnuplot not found, using plotters backend
 Benchmarking zmqrs/push_pull/tcp/16
 Benchmarking zmqrs/push_pull/tcp/16: Warming up for 2.0000 s
-Benchmarking zmqrs/push_pull/tcp/16: Collecting 30 samples in estimated 10.012 s (382k iterations)
+Benchmarking zmqrs/push_pull/tcp/16: Collecting 30 samples in estimated 10.011 s (385k iterations)
 Benchmarking zmqrs/push_pull/tcp/16: Analyzing
 Criterion.rs ERROR: error: Failed to access file "/home/runner/work/zmq.rs/zmq.rs/target/criterion/zmqrs_push_pull_tcp/16/base/sample.json": No such file or directory (os error 2)
-zmqrs/push_pull/tcp/16  time:   [25.520 µs 25.732 µs 25.939 µs]
-                        thrpt:  [602.38 KiB/s 607.22 KiB/s 612.26 KiB/s]
+zmqrs/push_pull/tcp/16  time:   [25.745 µs 25.928 µs 26.136 µs]
+                        thrpt:  [597.83 KiB/s 602.63 KiB/s 606.91 KiB/s]
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) high mild
 Benchmarking zmqrs/push_pull/tcp/256
 Benchmarking zmqrs/push_pull/tcp/256: Warming up for 2.0000 s
-Benchmarking zmqrs/push_pull/tcp/256: Collecting 30 samples in estimated 10.003 s (389k iterations)
+Benchmarking zmqrs/push_pull/tcp/256: Collecting 30 samples in estimated 10.011 s (384k iterations)
 Benchmarking zmqrs/push_pull/tcp/256: Analyzing
 Criterion.rs ERROR: error: Failed to access file "/home/runner/work/zmq.rs/zmq.rs/target/criterion/zmqrs_push_pull_tcp/256/base/sample.json": No such file or directory (os error 2)
-zmqrs/push_pull/tcp/256 time:   [25.416 µs 25.646 µs 25.867 µs]
-                        thrpt:  [9.4383 MiB/s 9.5196 MiB/s 9.6057 MiB/s]
-Found 3 outliers among 30 measurements (10.00%)
-  1 (3.33%) low mild
-  2 (6.67%) high mild
-Benchmarking zmqrs/push_pull/tcp/4096
-Benchmarking zmqrs/push_pull/tcp/4096: Warming up for 2.0000 s
-Benchmarking zmqrs/push_pull/tcp/4096: Collecting 30 samples in estimated 10.002 s (387k iterations)
-Benchmarking zmqrs/push_pull/tcp/4096: Analyzing
-Criterion.rs ERROR: error: Failed to access file "/home/runner/work/zmq.rs/zmq.rs/target/criterion/zmqrs_push_pull_tcp/4096/base/sample.json": No such file or directory (os error 2)
-zmqrs/push_pull/tcp/4096
-                        time:   [25.681 µs 25.872 µs 26.062 µs]
-                        thrpt:  [149.88 MiB/s 150.99 MiB/s 152.11 MiB/s]
+zmqrs/push_pull/tcp/256 time:   [25.465 µs 25.627 µs 25.786 µs]
+                        thrpt:  [9.4680 MiB/s 9.5268 MiB/s 9.5875 MiB/s]
 Found 2 outliers among 30 measurements (6.67%)
   1 (3.33%) low mild
   1 (3.33%) high mild
+Benchmarking zmqrs/push_pull/tcp/4096
+Benchmarking zmqrs/push_pull/tcp/4096: Warming up for 2.0000 s
+Benchmarking zmqrs/push_pull/tcp/4096: Collecting 30 samples in estimated 10.007 s (388k iterations)
+Benchmarking zmqrs/push_pull/tcp/4096: Analyzing
+Criterion.rs ERROR: error: Failed to access file "/home/runner/work/zmq.rs/zmq.rs/target/criterion/zmqrs_push_pull_tcp/4096/base/sample.json": No such file or directory (os error 2)
+zmqrs/push_pull/tcp/4096
+                        time:   [25.830 µs 25.945 µs 26.075 µs]
+                        thrpt:  [149.81 MiB/s 150.56 MiB/s 151.23 MiB/s]
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) low mild
 Benchmarking zmqrs/push_pull/tcp/65536
 Benchmarking zmqrs/push_pull/tcp/65536: Warming up for 2.0000 s
-Benchmarking zmqrs/push_pull/tcp/65536: Collecting 30 samples in estimated 10.005 s (317k iterations)
+Benchmarking zmqrs/push_pull/tcp/65536: Collecting 30 samples in estimated 10.006 s (335k iterations)
 Benchmarking zmqrs/push_pull/tcp/65536: Analyzing
 Criterion.rs ERROR: error: Failed to access file "/home/runner/work/zmq.rs/zmq.rs/target/criterion/zmqrs_push_pull_tcp/65536/base/sample.json": No such file or directory (os error 2)
 zmqrs/push_pull/tcp/65536
-                        time:   [29.967 µs 30.594 µs 31.344 µs]
-                        thrpt:  [1.9473 GiB/s 1.9950 GiB/s 2.0368 GiB/s]
+                        time:   [28.984 µs 29.651 µs 30.318 µs]
+                        thrpt:  [2.0132 GiB/s 2.0584 GiB/s 2.1058 GiB/s]
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) high mild
 
 Benchmarking zmqrs/push_pull/ipc/16
 Benchmarking zmqrs/push_pull/ipc/16: Warming up for 2.0000 s
-Benchmarking zmqrs/push_pull/ipc/16: Collecting 30 samples in estimated 10.002 s (609k iterations)
+Benchmarking zmqrs/push_pull/ipc/16: Collecting 30 samples in estimated 10.002 s (633k iterations)
 Benchmarking zmqrs/push_pull/ipc/16: Analyzing
 Criterion.rs ERROR: error: Failed to access file "/home/runner/work/zmq.rs/zmq.rs/target/criterion/zmqrs_push_pull_ipc/16/base/sample.json": No such file or directory (os error 2)
-zmqrs/push_pull/ipc/16  time:   [16.162 µs 16.304 µs 16.429 µs]
-                        thrpt:  [951.04 KiB/s 958.37 KiB/s 966.79 KiB/s]
+zmqrs/push_pull/ipc/16  time:   [15.808 µs 15.915 µs 16.010 µs]
+                        thrpt:  [975.93 KiB/s 981.76 KiB/s 988.42 KiB/s]
+Found 3 outliers among 30 measurements (10.00%)
+  1 (3.33%) low mild
+  2 (6.67%) high mild
 Benchmarking zmqrs/push_pull/ipc/256
 Benchmarking zmqrs/push_pull/ipc/256: Warming up for 2.0000 s
-Benchmarking zmqrs/push_pull/ipc/256: Collecting 30 samples in estimated 10.007 s (608k iterations)
+Benchmarking zmqrs/push_pull/ipc/256: Collecting 30 samples in estimated 10.004 s (616k iterations)
 Benchmarking zmqrs/push_pull/ipc/256: Analyzing
 Criterion.rs ERROR: error: Failed to access file "/home/runner/work/zmq.rs/zmq.rs/target/criterion/zmqrs_push_pull_ipc/256/base/sample.json": No such file or directory (os error 2)
-zmqrs/push_pull/ipc/256 time:   [16.163 µs 16.313 µs 16.471 µs]
-                        thrpt:  [14.823 MiB/s 14.966 MiB/s 15.105 MiB/s]
+zmqrs/push_pull/ipc/256 time:   [15.930 µs 16.022 µs 16.121 µs]
+                        thrpt:  [15.144 MiB/s 15.238 MiB/s 15.326 MiB/s]
+Found 2 outliers among 30 measurements (6.67%)
+  1 (3.33%) low mild
+  1 (3.33%) high mild
 Benchmarking zmqrs/push_pull/ipc/4096
 Benchmarking zmqrs/push_pull/ipc/4096: Warming up for 2.0000 s
-Benchmarking zmqrs/push_pull/ipc/4096: Collecting 30 samples in estimated 10.007 s (611k iterations)
+Benchmarking zmqrs/push_pull/ipc/4096: Collecting 30 samples in estimated 10.001 s (615k iterations)
 Benchmarking zmqrs/push_pull/ipc/4096: Analyzing
 Criterion.rs ERROR: error: Failed to access file "/home/runner/work/zmq.rs/zmq.rs/target/criterion/zmqrs_push_pull_ipc/4096/base/sample.json": No such file or directory (os error 2)
 zmqrs/push_pull/ipc/4096
-                        time:   [16.476 µs 16.601 µs 16.738 µs]
-                        thrpt:  [233.38 MiB/s 235.30 MiB/s 237.09 MiB/s]
+                        time:   [15.970 µs 16.061 µs 16.143 µs]
+                        thrpt:  [241.98 MiB/s 243.21 MiB/s 244.60 MiB/s]
 Benchmarking zmqrs/push_pull/ipc/65536
 Benchmarking zmqrs/push_pull/ipc/65536: Warming up for 2.0000 s
-Benchmarking zmqrs/push_pull/ipc/65536: Collecting 30 samples in estimated 10.015 s (279k iterations)
+Benchmarking zmqrs/push_pull/ipc/65536: Collecting 30 samples in estimated 10.008 s (265k iterations)
 Benchmarking zmqrs/push_pull/ipc/65536: Analyzing
 Criterion.rs ERROR: error: Failed to access file "/home/runner/work/zmq.rs/zmq.rs/target/criterion/zmqrs_push_pull_ipc/65536/base/sample.json": No such file or directory (os error 2)
 zmqrs/push_pull/ipc/65536
-                        time:   [35.411 µs 35.689 µs 35.967 µs]
-                        thrpt:  [1.6970 GiB/s 1.7102 GiB/s 1.7236 GiB/s]
+                        time:   [36.739 µs 37.020 µs 37.291 µs]
+                        thrpt:  [1.6367 GiB/s 1.6487 GiB/s 1.6613 GiB/s]
 

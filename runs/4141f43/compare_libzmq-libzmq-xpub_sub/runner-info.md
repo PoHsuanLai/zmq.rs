@@ -1,5 +1,5 @@
 ### Runner
-- date: 2026-12-06T06:24:12Z
+- date: 2026-12-13T12:12:44Z
 - commit: 4141f43a03b84fe825295b197823a2c39c6a0c7b
 - ref: refs/heads/v1-bench-harness
 - runner: ubuntu-24.04-arm
@@ -15,10 +15,10 @@
 
 ### Memory
 -                total        used        free      shared  buff/cache   available
-- Mem:            15Gi       1.2Gi        12Gi        45Mi       1.7Gi        14Gi
+- Mem:            15Gi       1.1Gi        13Gi        46Mi       1.7Gi        14Gi
 
 ### Kernel
-- Linux runnervm8zzg9 7.0.0-1020-azure #21~24.04.2-Ubuntu SMP PREEMPT Tue Nov 10 01:19:17 UTC 2026 aarch64 aarch64 aarch64 GNU/Linux
+- Linux runnervmhf5zu 7.0.0-1020-azure #21~24.04.2-Ubuntu SMP PREEMPT Tue Nov 10 01:19:17 UTC 2026 aarch64 aarch64 aarch64 GNU/Linux
 
 ### libzmq
 - Package: libzmq3-dev

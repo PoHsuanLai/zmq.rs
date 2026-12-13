@@ -3,176 +3,207 @@
 [1m[92m      Adding[0m criterion v0.5.1 [1m[33m(available: v0.8.2)[0m
 [1m[92m      Adding[0m parking_lot v0.12.5 [1m[33m(available: v0.13.0)[0m
 [1m[92m      Adding[0m pretty_env_logger v0.5.0 [1m[33m(available: v0.6.0)[0m
-[1m[92m      Adding[0m rand v0.9.5 [1m[33m(available: v0.10.4)[0m
+[1m[92m      Adding[0m rand v0.9.5 [1m[33m(available: v0.10.5)[0m
 [1m[92m      Adding[0m thiserror v1.0.69 [1m[33m(available: v2.0.21)[0m
 [1m[92m Downloading[0m crates ...
 [1m[92m  Downloaded[0m async-task v4.8.0
-[1m[92m  Downloaded[0m cc v1.13.0
-[1m[92m  Downloaded[0m find-msvc-tools v0.1.17
+[1m[92m  Downloaded[0m find-msvc-tools v0.1.18
 [1m[92m  Downloaded[0m anstyle v1.0.15
+[1m[92m  Downloaded[0m cc v1.14.0
+[1m[92m  Downloaded[0m getrandom v0.4.4
+[1m[92m  Downloaded[0m chrono v0.4.46
+[1m[92m  Downloaded[0m indexmap v2.15.0
 [1m[92m  Downloaded[0m memchr v2.8.4
+[1m[92m  Downloaded[0m mio v1.2.6
 [1m[92m  Downloaded[0m pin-project-lite v0.2.19
+[1m[92m  Downloaded[0m saa v5.6.6
+[1m[92m  Downloaded[0m serde_core v1.0.230
+[1m[92m  Downloaded[0m sdd v4.10.4
+[1m[92m  Downloaded[0m serde_json v1.0.157
+[1m[92m  Downloaded[0m serde_derive v1.0.230
 [1m[92m  Downloaded[0m signal-hook-registry v1.4.9
+[1m[92m  Downloaded[0m serde v1.0.230
+[1m[92m  Downloaded[0m scc v3.9.5
+[1m[92m  Downloaded[0m socket2 v0.6.7
+[1m[92m  Downloaded[0m tokio v1.54.2
 [1m[92m   Compiling[0m memchr v2.8.4
+[1m[92m   Compiling[0m serde_core v1.0.230
+[1m[92m   Compiling[0m serde v1.0.230
 [1m[92m   Compiling[0m pin-project-lite v0.2.19
-[1m[92m   Compiling[0m find-msvc-tools v0.1.17
-[1m[92m   Compiling[0m signal-hook-registry v1.4.9
-[1m[92m   Compiling[0m cc v1.13.0
+[1m[92m   Compiling[0m indexmap v2.15.0
+[1m[92m   Compiling[0m find-msvc-tools v0.1.18
+[1m[92m   Compiling[0m cc v1.14.0
 [1m[92m   Compiling[0m aho-corasick v1.1.5
+[1m[92m   Compiling[0m zeromq-src v0.2.6+4.3.4
+[1m[92m   Compiling[0m regex-automata v0.4.19
+[1m[92m   Compiling[0m toml_datetime v0.6.11
+[1m[92m   Compiling[0m serde_spanned v0.6.9
+[1m[92m   Compiling[0m toml_edit v0.22.27
 [1m[92m   Compiling[0m futures-util v0.3.34
+[1m[92m   Compiling[0m serde_derive v1.0.230
+[1m[92m   Compiling[0m toml v0.8.23
+[1m[92m   Compiling[0m system-deps v6.2.2
+[1m[92m   Compiling[0m regex v1.13.2
+[1m[92m   Compiling[0m zmq-sys2 v0.3.0
+[1m[92m   Compiling[0m getrandom v0.4.4
+[1m[92m   Compiling[0m serde_json v1.0.157
+[1m[92m   Compiling[0m signal-hook-registry v1.4.9
+[1m[92m   Compiling[0m socket2 v0.6.7
+[1m[92m   Compiling[0m mio v1.2.6
 [1m[92m   Compiling[0m anstyle v1.0.15
 [1m[92m   Compiling[0m clap_builder v4.6.10
-[1m[92m   Compiling[0m regex-automata v0.4.19
-[1m[92m   Compiling[0m zeromq-src v0.2.6+4.3.4
-[1m[92m   Compiling[0m zmq-sys2 v0.3.0
-[1m[92m   Compiling[0m regex v1.13.2
+[1m[92m   Compiling[0m tokio v1.54.2
 [1m[92m   Compiling[0m futures-executor v0.3.34
-[1m[92m   Compiling[0m serde_json v1.0.154
-[1m[92m   Compiling[0m tokio v1.54.1
+[1m[92m   Compiling[0m sdd v4.10.4
+[1m[92m   Compiling[0m saa v5.6.6
 [1m[92m   Compiling[0m env_logger v0.10.2
+[1m[92m   Compiling[0m tokio-util v0.7.20
+[1m[92m   Compiling[0m scc v3.9.5
 [1m[92m   Compiling[0m futures-lite v1.13.0
-[1m[92m   Compiling[0m tinytemplate v1.2.1
 [1m[92m   Compiling[0m futures v0.3.34
-[1m[92m   Compiling[0m asynchronous-codec v0.7.0
+[1m[92m   Compiling[0m uuid v1.29.3
+[1m[92m   Compiling[0m ciborium v0.2.2
 [1m[92m   Compiling[0m clap v4.6.10
+[1m[92m   Compiling[0m tinytemplate v1.2.1
+[1m[92m   Compiling[0m asynchronous-codec v0.7.0
 [1m[92m   Compiling[0m async-task v4.8.0
 [1m[92m   Compiling[0m criterion v0.5.1
 [1m[92m   Compiling[0m async-dispatcher v0.1.2
-[1m[92m   Compiling[0m tokio-util v0.7.20
+[1m[92m   Compiling[0m chrono v0.4.46
 [1m[92m   Compiling[0m zeromq v0.6.0-pre.1 (/home/runner/work/zmq.rs/zmq.rs)
 [1m[92m   Compiling[0m pretty_env_logger v0.5.0
 [1m[92m   Compiling[0m zmq2 v0.5.0
-[1m[92m    Finished[0m `bench` profile [optimized] target(s) in 42.81s
-[1m[92m     Running[0m benches/compare_libzmq.rs (target/release/build/zeromq/ee848aece0a7a6fa/out/compare_libzmq-ee848aece0a7a6fa)
+[1m[92m    Finished[0m `bench` profile [optimized] target(s) in 45.68s
+[1m[92m     Running[0m benches/compare_libzmq.rs (target/release/build/zeromq/f24d757b39906210/out/compare_libzmq-f24d757b39906210)
 Gnuplot not found, using plotters backend
 Benchmarking libzmq/xpub_sub/tcp/subs=1/16
 Benchmarking libzmq/xpub_sub/tcp/subs=1/16: Warming up for 2.0000 s
-Benchmarking libzmq/xpub_sub/tcp/subs=1/16: Collecting 20 samples in estimated 10.003 s (219k iterations)
+Benchmarking libzmq/xpub_sub/tcp/subs=1/16: Collecting 20 samples in estimated 10.008 s (225k iterations)
 Benchmarking libzmq/xpub_sub/tcp/subs=1/16: Analyzing
 libzmq/xpub_sub/tcp/subs=1/16
-                        time:   [44.636 µs 44.972 µs 45.260 µs]
-                        thrpt:  [345.23 KiB/s 347.43 KiB/s 350.05 KiB/s]
+                        time:   [44.300 µs 44.423 µs 44.537 µs]
+                        thrpt:  [350.83 KiB/s 351.73 KiB/s 352.71 KiB/s]
+Found 1 outliers among 20 measurements (5.00%)
+  1 (5.00%) high mild
 Benchmarking libzmq/xpub_sub/tcp/subs=1/256
 Benchmarking libzmq/xpub_sub/tcp/subs=1/256: Warming up for 2.0000 s
-Benchmarking libzmq/xpub_sub/tcp/subs=1/256: Collecting 20 samples in estimated 10.008 s (214k iterations)
+Benchmarking libzmq/xpub_sub/tcp/subs=1/256: Collecting 20 samples in estimated 10.006 s (218k iterations)
 Benchmarking libzmq/xpub_sub/tcp/subs=1/256: Analyzing
 libzmq/xpub_sub/tcp/subs=1/256
-                        time:   [45.458 µs 45.835 µs 46.205 µs]
-                        thrpt:  [5.2839 MiB/s 5.3265 MiB/s 5.3706 MiB/s]
+                        time:   [45.240 µs 45.450 µs 45.708 µs]
+                        thrpt:  [5.3413 MiB/s 5.3717 MiB/s 5.3965 MiB/s]
 Benchmarking libzmq/xpub_sub/tcp/subs=1/4096
 Benchmarking libzmq/xpub_sub/tcp/subs=1/4096: Warming up for 2.0000 s
-Benchmarking libzmq/xpub_sub/tcp/subs=1/4096: Collecting 20 samples in estimated 10.005 s (210k iterations)
+Benchmarking libzmq/xpub_sub/tcp/subs=1/4096: Collecting 20 samples in estimated 10.004 s (214k iterations)
 Benchmarking libzmq/xpub_sub/tcp/subs=1/4096: Analyzing
 libzmq/xpub_sub/tcp/subs=1/4096
-                        time:   [46.527 µs 46.838 µs 47.133 µs]
-                        thrpt:  [82.877 MiB/s 83.399 MiB/s 83.957 MiB/s]
+                        time:   [46.118 µs 46.344 µs 46.596 µs]
+                        thrpt:  [83.832 MiB/s 84.288 MiB/s 84.701 MiB/s]
 Benchmarking libzmq/xpub_sub/tcp/subs=1/65536
 Benchmarking libzmq/xpub_sub/tcp/subs=1/65536: Warming up for 2.0000 s
-Benchmarking libzmq/xpub_sub/tcp/subs=1/65536: Collecting 20 samples in estimated 10.012 s (143k iterations)
+Benchmarking libzmq/xpub_sub/tcp/subs=1/65536: Collecting 20 samples in estimated 10.007 s (147k iterations)
 Benchmarking libzmq/xpub_sub/tcp/subs=1/65536: Analyzing
 libzmq/xpub_sub/tcp/subs=1/65536
-                        time:   [69.039 µs 69.582 µs 70.042 µs]
-                        thrpt:  [892.32 MiB/s 898.22 MiB/s 905.28 MiB/s]
+                        time:   [67.482 µs 67.846 µs 68.249 µs]
+                        thrpt:  [915.77 MiB/s 921.20 MiB/s 926.18 MiB/s]
 
 Benchmarking libzmq/xpub_sub/tcp/subs=8/16
 Benchmarking libzmq/xpub_sub/tcp/subs=8/16: Warming up for 2.0000 s
-Benchmarking libzmq/xpub_sub/tcp/subs=8/16: Collecting 20 samples in estimated 10.010 s (61k iterations)
+Benchmarking libzmq/xpub_sub/tcp/subs=8/16: Collecting 20 samples in estimated 10.002 s (64k iterations)
 Benchmarking libzmq/xpub_sub/tcp/subs=8/16: Analyzing
 libzmq/xpub_sub/tcp/subs=8/16
-                        time:   [163.31 µs 164.68 µs 166.28 µs]
-                        thrpt:  [751.76 KiB/s 759.03 KiB/s 765.41 KiB/s]
-Found 1 outliers among 20 measurements (5.00%)
-  1 (5.00%) high mild
+                        time:   [156.86 µs 157.59 µs 158.25 µs]
+                        thrpt:  [789.87 KiB/s 793.21 KiB/s 796.89 KiB/s]
 Benchmarking libzmq/xpub_sub/tcp/subs=8/256
 Benchmarking libzmq/xpub_sub/tcp/subs=8/256: Warming up for 2.0000 s
-Benchmarking libzmq/xpub_sub/tcp/subs=8/256: Collecting 20 samples in estimated 10.030 s (60k iterations)
+Benchmarking libzmq/xpub_sub/tcp/subs=8/256: Collecting 20 samples in estimated 10.005 s (63k iterations)
 Benchmarking libzmq/xpub_sub/tcp/subs=8/256: Analyzing
 libzmq/xpub_sub/tcp/subs=8/256
-                        time:   [164.18 µs 165.84 µs 167.36 µs]
-                        thrpt:  [11.670 MiB/s 11.777 MiB/s 11.896 MiB/s]
+                        time:   [158.32 µs 159.13 µs 159.87 µs]
+                        thrpt:  [12.217 MiB/s 12.274 MiB/s 12.336 MiB/s]
 Benchmarking libzmq/xpub_sub/tcp/subs=8/4096
 Benchmarking libzmq/xpub_sub/tcp/subs=8/4096: Warming up for 2.0000 s
-Benchmarking libzmq/xpub_sub/tcp/subs=8/4096: Collecting 20 samples in estimated 10.026 s (56k iterations)
+Benchmarking libzmq/xpub_sub/tcp/subs=8/4096: Collecting 20 samples in estimated 10.015 s (59k iterations)
 Benchmarking libzmq/xpub_sub/tcp/subs=8/4096: Analyzing
 libzmq/xpub_sub/tcp/subs=8/4096
-                        time:   [179.74 µs 181.42 µs 183.20 µs]
-                        thrpt:  [170.58 MiB/s 172.25 MiB/s 173.86 MiB/s]
-Benchmarking libzmq/xpub_sub/tcp/subs=8/65536
-Benchmarking libzmq/xpub_sub/tcp/subs=8/65536: Warming up for 2.0000 s
-Benchmarking libzmq/xpub_sub/tcp/subs=8/65536: Collecting 20 samples in estimated 10.000 s (31k iterations)
-Benchmarking libzmq/xpub_sub/tcp/subs=8/65536: Analyzing
-libzmq/xpub_sub/tcp/subs=8/65536
-                        time:   [323.84 µs 326.87 µs 330.11 µs]
-                        thrpt:  [1.4791 GiB/s 1.4938 GiB/s 1.5078 GiB/s]
+                        time:   [169.08 µs 170.61 µs 171.93 µs]
+                        thrpt:  [181.76 MiB/s 183.16 MiB/s 184.82 MiB/s]
 Found 1 outliers among 20 measurements (5.00%)
   1 (5.00%) high mild
+Benchmarking libzmq/xpub_sub/tcp/subs=8/65536
+Benchmarking libzmq/xpub_sub/tcp/subs=8/65536: Warming up for 2.0000 s
+Benchmarking libzmq/xpub_sub/tcp/subs=8/65536: Collecting 20 samples in estimated 10.047 s (32k iterations)
+Benchmarking libzmq/xpub_sub/tcp/subs=8/65536: Analyzing
+libzmq/xpub_sub/tcp/subs=8/65536
+                        time:   [311.86 µs 313.91 µs 316.15 µs]
+                        thrpt:  [1.5445 GiB/s 1.5555 GiB/s 1.5657 GiB/s]
+Found 2 outliers among 20 measurements (10.00%)
+  2 (10.00%) high mild
 
 Benchmarking libzmq/xpub_sub/ipc/subs=1/16
 Benchmarking libzmq/xpub_sub/ipc/subs=1/16: Warming up for 2.0000 s
-Benchmarking libzmq/xpub_sub/ipc/subs=1/16: Collecting 20 samples in estimated 10.001 s (275k iterations)
+Benchmarking libzmq/xpub_sub/ipc/subs=1/16: Collecting 20 samples in estimated 10.003 s (280k iterations)
 Benchmarking libzmq/xpub_sub/ipc/subs=1/16: Analyzing
 libzmq/xpub_sub/ipc/subs=1/16
-                        time:   [38.916 µs 39.651 µs 40.268 µs]
-                        thrpt:  [388.03 KiB/s 394.06 KiB/s 401.50 KiB/s]
+                        time:   [35.618 µs 35.709 µs 35.823 µs]
+                        thrpt:  [436.18 KiB/s 437.56 KiB/s 438.68 KiB/s]
 Benchmarking libzmq/xpub_sub/ipc/subs=1/256
 Benchmarking libzmq/xpub_sub/ipc/subs=1/256: Warming up for 2.0000 s
-Benchmarking libzmq/xpub_sub/ipc/subs=1/256: Collecting 20 samples in estimated 10.005 s (246k iterations)
+Benchmarking libzmq/xpub_sub/ipc/subs=1/256: Collecting 20 samples in estimated 10.002 s (274k iterations)
 Benchmarking libzmq/xpub_sub/ipc/subs=1/256: Analyzing
 libzmq/xpub_sub/ipc/subs=1/256
-                        time:   [39.263 µs 39.770 µs 40.450 µs]
-                        thrpt:  [6.0356 MiB/s 6.1388 MiB/s 6.2182 MiB/s]
+                        time:   [36.706 µs 36.789 µs 36.866 µs]
+                        thrpt:  [6.6224 MiB/s 6.6363 MiB/s 6.6513 MiB/s]
 Found 1 outliers among 20 measurements (5.00%)
-  1 (5.00%) high mild
+  1 (5.00%) low mild
 Benchmarking libzmq/xpub_sub/ipc/subs=1/4096
 Benchmarking libzmq/xpub_sub/ipc/subs=1/4096: Warming up for 2.0000 s
-Benchmarking libzmq/xpub_sub/ipc/subs=1/4096: Collecting 20 samples in estimated 10.007 s (247k iterations)
+Benchmarking libzmq/xpub_sub/ipc/subs=1/4096: Collecting 20 samples in estimated 10.005 s (257k iterations)
 Benchmarking libzmq/xpub_sub/ipc/subs=1/4096: Analyzing
 libzmq/xpub_sub/ipc/subs=1/4096
-                        time:   [39.662 µs 39.790 µs 39.902 µs]
-                        thrpt:  [97.897 MiB/s 98.171 MiB/s 98.488 MiB/s]
+                        time:   [38.654 µs 38.741 µs 38.809 µs]
+                        thrpt:  [100.65 MiB/s 100.83 MiB/s 101.06 MiB/s]
 Found 1 outliers among 20 measurements (5.00%)
-  1 (5.00%) high mild
+  1 (5.00%) low mild
 Benchmarking libzmq/xpub_sub/ipc/subs=1/65536
 Benchmarking libzmq/xpub_sub/ipc/subs=1/65536: Warming up for 2.0000 s
-Benchmarking libzmq/xpub_sub/ipc/subs=1/65536: Collecting 20 samples in estimated 10.002 s (181k iterations)
+Benchmarking libzmq/xpub_sub/ipc/subs=1/65536: Collecting 20 samples in estimated 10.000 s (186k iterations)
 Benchmarking libzmq/xpub_sub/ipc/subs=1/65536: Analyzing
 libzmq/xpub_sub/ipc/subs=1/65536
-                        time:   [54.428 µs 54.811 µs 55.339 µs]
-                        thrpt:  [1.1029 GiB/s 1.1136 GiB/s 1.1214 GiB/s]
-Found 1 outliers among 20 measurements (5.00%)
-  1 (5.00%) high severe
+                        time:   [53.932 µs 54.084 µs 54.230 µs]
+                        thrpt:  [1.1255 GiB/s 1.1285 GiB/s 1.1317 GiB/s]
 
 Benchmarking libzmq/xpub_sub/ipc/subs=8/16
 Benchmarking libzmq/xpub_sub/ipc/subs=8/16: Warming up for 2.0000 s
-Benchmarking libzmq/xpub_sub/ipc/subs=8/16: Collecting 20 samples in estimated 10.006 s (92k iterations)
+Benchmarking libzmq/xpub_sub/ipc/subs=8/16: Collecting 20 samples in estimated 10.007 s (93k iterations)
 Benchmarking libzmq/xpub_sub/ipc/subs=8/16: Analyzing
 libzmq/xpub_sub/ipc/subs=8/16
-                        time:   [107.95 µs 108.88 µs 109.92 µs]
-                        thrpt:  [1.1106 MiB/s 1.1211 MiB/s 1.1308 MiB/s]
+                        time:   [106.13 µs 106.54 µs 106.99 µs]
+                        thrpt:  [1.1409 MiB/s 1.1457 MiB/s 1.1502 MiB/s]
 Benchmarking libzmq/xpub_sub/ipc/subs=8/256
 Benchmarking libzmq/xpub_sub/ipc/subs=8/256: Warming up for 2.0000 s
-Benchmarking libzmq/xpub_sub/ipc/subs=8/256: Collecting 20 samples in estimated 10.012 s (93k iterations)
+Benchmarking libzmq/xpub_sub/ipc/subs=8/256: Collecting 20 samples in estimated 10.015 s (93k iterations)
 Benchmarking libzmq/xpub_sub/ipc/subs=8/256: Analyzing
 libzmq/xpub_sub/ipc/subs=8/256
-                        time:   [107.26 µs 108.05 µs 109.01 µs]
-                        thrpt:  [17.918 MiB/s 18.077 MiB/s 18.209 MiB/s]
-Found 4 outliers among 20 measurements (20.00%)
-  1 (5.00%) low mild
-  3 (15.00%) high severe
+                        time:   [106.75 µs 107.20 µs 107.73 µs]
+                        thrpt:  [18.129 MiB/s 18.220 MiB/s 18.296 MiB/s]
+Found 1 outliers among 20 measurements (5.00%)
+  1 (5.00%) high mild
 Benchmarking libzmq/xpub_sub/ipc/subs=8/4096
 Benchmarking libzmq/xpub_sub/ipc/subs=8/4096: Warming up for 2.0000 s
-Benchmarking libzmq/xpub_sub/ipc/subs=8/4096: Collecting 20 samples in estimated 10.015 s (83k iterations)
+Benchmarking libzmq/xpub_sub/ipc/subs=8/4096: Collecting 20 samples in estimated 10.019 s (85k iterations)
 Benchmarking libzmq/xpub_sub/ipc/subs=8/4096: Analyzing
 libzmq/xpub_sub/ipc/subs=8/4096
-                        time:   [118.06 µs 118.83 µs 119.58 µs]
-                        thrpt:  [261.34 MiB/s 262.98 MiB/s 264.70 MiB/s]
+                        time:   [117.50 µs 117.97 µs 118.61 µs]
+                        thrpt:  [263.48 MiB/s 264.90 MiB/s 265.96 MiB/s]
 Benchmarking libzmq/xpub_sub/ipc/subs=8/65536
 Benchmarking libzmq/xpub_sub/ipc/subs=8/65536: Warming up for 2.0000 s
-Benchmarking libzmq/xpub_sub/ipc/subs=8/65536: Collecting 20 samples in estimated 10.044 s (41k iterations)
+Benchmarking libzmq/xpub_sub/ipc/subs=8/65536: Collecting 20 samples in estimated 10.011 s (41k iterations)
 Benchmarking libzmq/xpub_sub/ipc/subs=8/65536: Analyzing
 libzmq/xpub_sub/ipc/subs=8/65536
-                        time:   [249.53 µs 253.85 µs 259.37 µs]
-                        thrpt:  [1.8826 GiB/s 1.9235 GiB/s 1.9568 GiB/s]
+                        time:   [243.64 µs 244.70 µs 245.67 µs]
+                        thrpt:  [1.9875 GiB/s 1.9955 GiB/s 2.0041 GiB/s]
 Found 2 outliers among 20 measurements (10.00%)
-  2 (10.00%) high mild
+  1 (5.00%) low mild
+  1 (5.00%) high mild
 
